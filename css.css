@@ -159,7 +159,6 @@
   /* Workshop */
   .workshop p {
     text-align: center;
-    
   }
   
   /* Contact */
@@ -281,22 +280,25 @@
     text-align: center;
   }
 
-  .cards-container {
-    display: flex;
-    gap: 20px; /* espaço entre os cards */
-    justify-content: center;
-    flex-wrap: wrap; /* para responsividade */
-    padding: 20px;
-  }
 
-  .card {
-    width: 500px;
+  .oficina {
+    text-align: center; /* centraliza conteúdo inline, como imagens e textos */
+    margin: 0 auto;  
+    
+}
+
+.oficina img {
+    width: 1000px;
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
     background-color: #00000050;
     transition: transform 0.3s, box-shadow 0.3s;
-  }
+    
+}
+
+
+
   
   
 
